@@ -1,0 +1,15 @@
+Package: CBART
+Title: Concordance for Bayesian Additive Regression Trees
+Version: 0.0.1
+Authors@R: 
+    person("Dosten", "Kpozehouen", , "dosten-kpozehouen@uiowa.edu", role = c("aut", "cre"))
+Description: This package provides function to calculate the concordance probability of a BART model for survival outcome.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LinkingTo: Rcpp, RcppArmadillo
+Imports: Rcpp (>= 1.0.0), abind
+SystemRequirements: C++11
+Suggests: knitr, rmarkdown
+VignetteBuilder: knitr
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
